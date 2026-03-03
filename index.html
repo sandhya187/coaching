@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bright Future Academy</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f4f7fb;
+    color:#333;
+}
+
+/* HEADER */
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    background:white;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 8%;
+    z-index:1000;
+}
+
+header h1{
+    color:#2c3e50;
+}
+
+nav a{
+    text-decoration:none;
+    color:#333;
+    margin-left:25px;
+    font-weight:500;
+}
+
+nav a:hover{
+    color:#007bff;
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1350&q=80');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:0 20px;
+}
+
+.hero h2{
+    font-size:48px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:18px;
+    margin-bottom:30px;
+}
+
+.hero button{
+    padding:14px 30px;
+    border:none;
+    background:#007bff;
+    color:white;
+    font-size:16px;
+    border-radius:30px;
+    cursor:pointer;
+}
+
+/* SECTION */
+section{
+    padding:80px 8%;
+}
+
+/* COURSES */
+.courses h2{
+    text-align:center;
+    margin-bottom:50px;
+    font-size:35px;
+}
+
+.course-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    text-align:center;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    margin-bottom:10px;
+    color:#007bff;
+}
+
+/* WHY US */
+.why{
+    background:white;
+    border-radius:20px;
+    text-align:center;
+}
+
+.why h2{
+    margin-bottom:30px;
+}
+
+/* TESTIMONIAL */
+.testimonial{
+    background:#eaf3ff;
+    text-align:center;
+}
+
+.review{
+    max-width:600px;
+    margin:auto;
+    font-style:italic;
+}
+
+/* CONTACT */
+.contact{
+    background:#007bff;
+    color:white;
+    text-align:center;
+    border-radius:20px;
+}
+
+.contact a{
+    display:inline-block;
+    margin-top:15px;
+    padding:12px 25px;
+    background:white;
+    color:#007bff;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+/* WHATSAPP */
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:white;
+    padding:15px;
+    border-radius:50%;
+    text-decoration:none;
+    font-size:20px;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#222;
+    color:white;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Bright Future Academy</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#contact">Enroll</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div>
+        <h2>Build Your Successful Career</h2>
+        <p>Expert Coaching for School & Competitive Exams</p>
+        <button onclick="document.getElementById('contact').scrollIntoView()">Enroll Now</button>
+    </div>
+</section>
+
+<section class="courses" id="courses">
+    <h2>Our Courses</h2>
+    <div class="course-grid">
+        <div class="card">
+            <h3>Class 9-10 Coaching</h3>
+            <p>Strong foundation for board exams.</p>
+        </div>
+        <div class="card">
+            <h3>Class 11-12 Science</h3>
+            <p>Physics, Chemistry, Maths & Biology.</p>
+        </div>
+        <div class="card">
+            <h3>Competitive Exams</h3>
+            <p>Preparation for NEET, JEE & Govt Exams.</p>
+        </div>
+    </div>
+</section>
+
+<section class="why">
+    <h2>Why Choose Us?</h2>
+    <p>✔ Experienced Faculty<br>
+       ✔ Small Batch Size<br>
+       ✔ Regular Tests & Doubt Sessions<br>
+       ✔ Proven Results</p>
+</section>
+
+<section class="testimonial">
+    <h2>Student Review</h2>
+    <div class="review">
+        "The teachers are very supportive and helped me score 92% in my board exams!"
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Start Your Learning Journey Today</h2>
+    <p>Call us for admission details</p>
+    <a href="tel:+911234567890">Call Now</a>
+</section>
+
+<a href="https://wa.me/911234567890" class="whatsapp">💬</a>
+
+<footer>
+    © 2026 Bright Future Academy | All Rights Reserved
+</footer>
+
+</body>
+</html>
